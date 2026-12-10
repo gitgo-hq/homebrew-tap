@@ -1,30 +1,30 @@
 class Gitgo < Formula
   desc "Self-maintaining APIs: verified upgrade PRs, security gates, and merge train"
   homepage "https://gitgo.dev"
-  version "1.1.0"
+  version "1.1.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/gitgo-hq/gitgo/releases/download/v#{version}/gitgo-aarch64-apple-darwin.tar.gz"
-      sha256 "79933e6c143e9fb36ca04f9a60aff73a7a1b71f2215f56971d99488af511dd28"
+      sha256 "ac5cbb90fffbbdda424b2ee86029a8cb3165eba6d4faddeb40419b56a9ae8389"
     end
 
     on_intel do
       url "https://github.com/gitgo-hq/gitgo/releases/download/v#{version}/gitgo-x86_64-apple-darwin.tar.gz"
-      sha256 "28381b51d525c0122958da26a43b863fbaa7e41f02046b51189d6b4d977ece4a"
+      sha256 "749ed9b81b4d5c4efb646d2da2f329c65406141659beb4a118de78ef89da83fd"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/gitgo-hq/gitgo/releases/download/v#{version}/gitgo-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e9752a3724a9192055c8b525c2160ec76e3b662879d8f52fa8747b93928b6257"
+      sha256 "6c1bb0c23aa2e785b3bc157a5e0a96d8eac2be33dfd3a9598c6509370f2466b3"
     end
 
     on_intel do
       url "https://github.com/gitgo-hq/gitgo/releases/download/v#{version}/gitgo-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "652e3bab61f3f8000231689bc576560d109bb84d6729e6733fa287cf2754b24a"
+      sha256 "60efdc41385a19a44582dcb3ebdcf575565f3485ead4b449af32b37fdb02fb4b"
     end
   end
 
